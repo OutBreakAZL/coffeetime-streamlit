@@ -2,7 +2,7 @@ name: Entrenar y evaluar CoffeeTime
 on:
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   train:
     runs-on: ubuntu-latest
@@ -24,3 +24,12 @@ jobs:
             metrics.json
           if-no-files-found: error
           retention-days: 7
+      - name: Guardar modelo validado en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add model.joblib metadata.json metrics.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Guardar modelo y métricas después de validar"
+            git push
+          fi
