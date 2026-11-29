@@ -1,0 +1,22 @@
+{
+  "train_rows": 1200,
+  "test_rows": 300,
+  "random_state": 42,
+  "accuracy": 0.66,
+  "precision": 0.7136150234741784,
+  "recall": 0.7875647668393783,
+  "f1": 0.7487684729064039,
+  "roc_auc": 0.6464577986538182,
+  "confusion_matrix": [
+    [
+      46,
+      61
+    ],
+    [
+      41,
+      152
+    ]
+  ],
+  "majority_baseline_accuracy": 0.6433333333333333,
+  "scope": "Holdout estratificado 80/20; no demuestra desempeño futuro en producción."
+}

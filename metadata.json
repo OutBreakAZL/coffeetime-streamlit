@@ -1,0 +1,25 @@
+{
+  "categories": {
+    "canal_compra": [
+      "Aplicación",
+      "Delivery",
+      "Presencial"
+    ],
+    "producto_favorito": [
+      "Bebidas frías",
+      "Café",
+      "Otros",
+      "Postres"
+    ]
+  },
+  "defaults": {
+    "edad": 35.0,
+    "visitas_ultimos_90_dias": 5.0,
+    "gasto_promedio": 21.9,
+    "dias_desde_ultima_visita": 16.0,
+    "usa_programa_fidelidad": 0.0,
+    "descuentos_utilizados": 1.0,
+    "calificacion_promedio": 4.1,
+    "frecuencia_compras": 1.64
+  }
+}
